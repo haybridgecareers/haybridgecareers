@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Haybridge Careers and Opportunities</title>
-<meta name="claude:search" content="A school careers website listing upcoming jobs, apprenticeships, colleges, universities and open days for students, parents and staff, filterable by year group. It also has a local labour market information page for Worcestershire and Dudley with sector bar charts and key employers. Sky teal and slate grey design in the style of the school website, with a dashed pathway line from Year 7 to a career. Includes a post-16 options guide explaining level 2 Foundation and Occupational Certificates and the level 3 VAAT routes: V Levels, apprenticeships, A Levels and T Levels, plus a post-18 options guide covering university, degree apprenticeships, work, student finance and studying abroad, like a school careers hub or opportunities board.">
+<meta name="claude:search" content="A school careers website listing upcoming jobs, apprenticeships, colleges, universities and open days for students, parents and staff, filterable by year group. It also has a local labour market information page for Worcestershire and Dudley with sector bar charts and key employers. Sky teal and slate grey design in the style of the school website, with a dashed pathway line from Year 7 to a career. Includes a post-16 options guide explaining level 2 Foundation and Occupational Certificates and the level 3 VAAT routes: V Levels, apprenticeships, A Levels and T Levels, a Unifrog sign-in guide for students and parents, plus a post-18 options guide covering university, degree apprenticeships, work, student finance and studying abroad, like a school careers hub or opportunities board.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Jost:wght@400;500;600;700&display=swap">
 <style>
@@ -123,6 +123,7 @@ main{padding:32px 0 56px}
     <div class="tools">
       <input type="search" id="q" placeholder="Search, e.g. engineering" aria-label="Search opportunities">
       <div class="tools" id="aud" style="margin:0" role="group" aria-label="Filter by year group"></div>
+      <button class="chip" id="odchip" aria-pressed="false" hidden>Open days and visits only</button>
     </div>
     <div class="list" id="list"></div>
     <details class="past" id="pastbox"><summary>Past opportunities (<span id="pastn">0</span>)</summary><div class="list" id="pastlist" style="margin-top:12px"></div></details>
@@ -240,7 +241,7 @@ main{padding:32px 0 56px}
     <ul class="tips">
       <li>If you don't get a grade 4 in English or maths, you'll carry on studying it after Year 11 alongside your main course.</li>
       <li>There is no wrong door. Level 2 can lead to level 3, and every level 3 route can lead to university, an apprenticeship or a job.</li>
-      <li>Go to open days. Entry requirements and the courses on offer vary between sixth forms and colleges, so check the <a href="#opendays">open days</a> and <a href="#college">colleges</a> pages.</li>
+      <li>Go to open days. Entry requirements and the courses on offer vary between sixth forms and colleges, so check the <a href="#college">colleges</a> and <a href="#university">universities</a> pages for open days.</li>
     </ul>
     <p class="src">Sources: Department for Education, <a href="https://www.gov.uk/government/publications/post-16-pathways-implementation-plan/post-16-pathways-implementation-plan">Post-16 pathways implementation plan</a>; <a href="https://www.gov.uk/guidance/qualification-funding-approval/post-16-pathways-reform">post-16 pathways reform</a>, <a href="https://explore-education-statistics.service.gov.uk/find-statistics/participation-in-education-training-and-employment-age-16-to-21">participation in education age 16 to 21 (2025)</a>, <a href="https://www.gov.uk/government/publications/t-level-and-t-level-foundation-year-entrant-data-2025-to-2026/t-level-and-t-level-foundation-year-entrant-data-2025-to-2026">T Level entrant data</a>; <a href="https://feweek.co.uk/?p=143467">FE Week</a>. Subjects and dates may still change. Checked December 2026.</p>
   </section>
@@ -320,7 +321,7 @@ main{padding:32px 0 56px}
     <ul class="tips">
       <li>There's no wrong door. You can start at level 4 and top up later, switch from work to study, or apply to university after a gap year.</li>
       <li>You can apply for university and apprenticeships at the same time, so keep your options open.</li>
-      <li>See what's coming up on the <a href="#university">universities</a>, <a href="#apprenticeships">apprenticeships</a> and <a href="#opendays">open days</a> pages.</li>
+      <li>See what's coming up, including open days, on the <a href="#university">universities</a> and <a href="#jobs">jobs and apprenticeships</a> pages.</li>
     </ul>
     <h3>Find out more about student finance</h3>
     <div class="links" style="margin-top:12px"><ul>
@@ -329,6 +330,40 @@ main{padding:32px 0 56px}
       <li><a href="https://www.moneysavingexpert.com/students/should-i-get-student-loan/" target="_blank" rel="noopener">MoneySavingExpert student loans guide</a>: a plain-English explanation of how repayments really work.</li>
     </ul></div>
     <p class="src">Sources: DfE, <a href="https://www.gov.uk/government/publications/tuition-fees-and-student-support-2026-to-2027-academic-year/changes-to-tuition-fees-2026-to-2027-academic-year-and-2027-to-2028-academic-year">tuition fee changes 2026–28</a>, <a href="https://www.gov.uk/government/news/student-loans-repayment-threshold-announcement">repayment thresholds</a>, <a href="https://www.gov.uk/lifelong-learning-entitlement">Lifelong Learning Entitlement</a>, <a href="https://www.gov.uk/government/publications/maintenance-grants-for-higher-education-students">maintenance grants</a>, <a href="https://www.gov.uk/guidance/study-in-the-european-union">studying in the EU</a>; <a href="https://www.ucas.com/ucas/undergraduate/getting-started/when-apply">UCAS key dates</a>; <a href="https://www.councilofdeans.org.uk/wp-content/uploads/2025/12/101225-UCAS-end-of-cycle-report-briefing.pdf">UCAS 2025 end of cycle data</a>; DfE <a href="https://explore-education-statistics.service.gov.uk/find-statistics/apprenticeships/2024-25">apprenticeship statistics 2024/25</a>; <a href="https://www.fenews.co.uk/skills/ise-apprenticeships-rise-as-graduate-vacancies-drop-8-apprenticeship-hiring-increased-by-8">Institute of Student Employers survey 2025</a>. Checked December 2026.</p>
+  </section>
+
+<style>
+.steps{counter-reset:st;list-style:none;padding:0;margin:12px 0 0;display:grid;gap:10px}
+.steps li{counter-increment:st;display:grid;grid-template-columns:44px minmax(0,1fr);gap:12px;align-items:start;background:var(--brand2);padding:12px 14px}
+.steps li::before{content:counter(st);display:grid;place-items:center;width:36px;height:36px;border-radius:50%;background:var(--btn);color:#fff;font-weight:700}
+.uf-go{margin-top:14px}
+</style>
+  <section id="view-uf" class="p16" hidden>
+    <h2>Unifrog</h2>
+    <p class="lead">Unifrog is the careers platform we use at Haybridge. You can use it to explore careers, search for apprenticeships, universities and college courses, and record your skills and experiences. Students and parents can both have an account.</p>
+    <div class="abroad">
+      <div class="opt">
+        <h4>Students: how to log in</h4>
+        <ol class="steps">
+          <li><span>Go to <a href="https://www.unifrog.org/sign-in" target="_blank" rel="noopener">unifrog.org/sign-in</a>.</span></li>
+          <li><span>Choose <b>Sign in with Microsoft</b>.</span></li>
+          <li><span>Sign in with your <b>school Microsoft account</b>, the same email and password you use for Teams and Outlook. There is no separate Unifrog password to remember.</span></li>
+        </ol>
+        <a class="go uf-go" href="https://www.unifrog.org/sign-in" target="_blank" rel="noopener">Go to Unifrog sign-in</a>
+        <dl style="margin-top:16px"><dt>Works on</dt><dd>any phone, tablet or computer where you can sign in to your school Microsoft account.</dd><dt>Can't get in?</dt><dd>if you see a message asking for approval, or Unifrog doesn't recognise you, tell the careers lead. Your account details may need updating.</dd></dl>
+      </div>
+      <div class="opt">
+        <h4>Parents and carers: how to sign up</h4>
+        <ol class="steps">
+          <li><span>The school links your email address to your child's Unifrog account. If you're not sure we have your current email, contact the school.</span></li>
+          <li><span>Go to <a href="https://www.unifrog.org/parent" target="_blank" rel="noopener">unifrog.org/parent</a> and enter that email address, or choose <b>Sign in with Google</b> if it's a Google account.</span></li>
+          <li><span>Follow the steps to create your account. After that, sign in at the normal sign-in page with your email and password, or with Google.</span></li>
+        </ol>
+        <a class="go uf-go" href="https://www.unifrog.org/parent" target="_blank" rel="noopener">Create a parent account</a>
+        <dl style="margin-top:16px"><dt>Please note</dt><dd>parents can't use the Microsoft sign-in option. Use your email address or Google instead.</dd><dt>What you can do</dt><dd>see your child's upcoming tasks and events, try the same tools they use, read guides for parents, and sign up for free parent webinars and Unifrog's monthly parent newsletter.</dd><dt>Can't create an account?</dt><dd>usually your email isn't linked to your child's profile yet, or your child doesn't have an account. Contact the school and we'll sort it out.</dd></dl>
+      </div>
+    </div>
+    <p class="src">Source: Unifrog help guides, <a href="https://www.unifrog.org/help/using-sso-to-sign-in-to-unifrog">using SSO to sign in</a> and <a href="https://www.unifrog.org/help/parent-guardian-accounts">parent/guardian accounts</a>. Checked December 2026.</p>
   </section>
 
   <section id="view-lmi" class="lmi" hidden>
@@ -392,12 +427,14 @@ footer{background:var(--slate);color:#eef1f3;padding:22px 0;font-size:15px;borde
 <script>
 {
 const SECTIONS=[
- {id:'jobs',name:'Jobs',blurb:'Part-time jobs, vacancies and work experience.',links:[['Find a job (GOV.UK)','https://www.gov.uk/find-a-job'],['National Careers Service','https://nationalcareers.service.gov.uk']]},
- {id:'apprenticeships',name:'Apprenticeships',blurb:'Earn while you learn: apprenticeship vacancies and events.',links:[['Find an apprenticeship (GOV.UK)','https://www.gov.uk/apply-apprenticeship'],['Amazing Apprenticeships','https://amazingapprenticeships.com']]},
- {id:'college',name:'Colleges',blurb:'College courses, T Levels and college events.',links:[['T Levels','https://www.tlevels.gov.uk'],['Dudley College','https://www.dudleycol.ac.uk'],['Heart of Worcestershire College','https://www.howcollege.ac.uk']]},
- {id:'university',name:'Universities',blurb:'Degree courses, taster days, summer schools and student finance.',links:[['UCAS','https://www.ucas.com'],['Discover Uni','https://discoveruni.gov.uk']]},
- {id:'opendays',name:'Open days',blurb:'College and university open days, open evenings and campus tours.',links:[['UCAS open days search','https://www.ucas.com/undergraduate/what-and-where-study/open-days-and-events']]}
+ {id:'jobs',name:'Jobs and apprenticeships',match:['jobs','apprenticeships'],blurb:'Part-time jobs, vacancies, work experience and apprenticeships.',links:[['Find an apprenticeship (GOV.UK)','https://www.gov.uk/apply-apprenticeship'],['Amazing Apprenticeships','https://amazingapprenticeships.com'],['Find a job (GOV.UK)','https://www.gov.uk/find-a-job'],['National Careers Service','https://nationalcareers.service.gov.uk']]},
+ {id:'college',name:'Colleges',match:['college'],od:true,blurb:'College courses, T Levels, open days and college events.',links:[['T Levels','https://www.tlevels.gov.uk'],['Dudley College','https://www.dudleycol.ac.uk'],['Heart of Worcestershire College','https://www.howcollege.ac.uk']]},
+ {id:'university',name:'Universities',match:['university','opendays'],od:true,blurb:'Degree courses, open days, campus tours, taster days and student finance.',links:[['UCAS','https://www.ucas.com'],['Discover Uni','https://discoveruni.gov.uk'],['UCAS open days search','https://www.ucas.com/undergraduate/what-and-where-study/open-days-and-events']]}
 ];
+const STATIC={post16:'view-p16',post18:'view-p18',unifrog:'view-uf',lmi:'view-lmi'};
+const ALIAS={apprenticeships:'jobs',opendays:'university'};
+const isOD=o=>/open (day|evening|event)|campus tour|taster|visit/i.test((o.type||'')+' '+o.title);
+let odOnly=false;
 const AUD=['Year 7–9','Year 10–11','Year 12–13','Parents','Staff'];
 const AUDMAP={'Year 7–9':['Year 7','Year 8','Year 9'],'Year 10–11':['Year 10','Year 11'],'Year 12–13':['Year 12','Year 13'],'Parents':['Parents'],'Staff':['Staff']};
 const ALL=(window.OPPORTUNITIES||[]);
@@ -409,7 +446,8 @@ const isPast=o=>{const e=day(o.endDate||o.date);return e?e<today:false};
 const MON=['Jan','Feb','Mar','Apr','May','Jun','Jul','Aug','Sep','Oct','Nov','Dec'];
 const DAYS=['Sun','Mon','Tue','Wed','Thu','Fri','Sat'];
 let aud=null;try{aud=localStorage.getItem('hc-aud')||null}catch(e){}
-const sname=id=>(SECTIONS.find(s=>s.id===id)||{}).name||'';
+const secOf=o=>SECTIONS.find(s=>s.match.includes(o.section));
+const sname=id=>(SECTIONS.find(s=>s.match.includes(id))||{}).name||'';
 
 function card(o){
   const d=day(o.date);
@@ -429,10 +467,10 @@ function matches(o){
 const byDate=(a,b)=>(day(a.date)||9e15)-(day(b.date)||9e15);
 
 function renderNav(view){
-  $('nav').innerHTML=[['','Home'],['post16','Post-16 options'],['post18','Post-18 options'],...SECTIONS.map(s=>[s.id,s.name]),['lmi','Local job market']].map(([id,n])=>`<a href="#${id}"${id===view?' aria-current="page"':''}>${esc(n)}</a>`).join('');
+  $('nav').innerHTML=[['','Home'],['post16','Post-16 options'],['post18','Post-18 options'],...SECTIONS.map(s=>[s.id,s.name]),['unifrog','Unifrog'],['lmi','Local job market']].map(([id,n])=>`<a href="#${id}"${id===view?' aria-current="page"':''}>${esc(n)}</a>`).join('');
 }
 function renderTiles(){
-  $('tiles').innerHTML=SECTIONS.map(s=>{const n=ALL.filter(o=>o.section===s.id&&!isPast(o)).length;return `<a class="tile" href="#${s.id}"><b>${n}</b><strong>${esc(s.name)}</strong><small>${n===1?'opportunity':'opportunities'} coming up</small></a>`}).join('')+`<a class="tile" href="#post16"><b>VAAT</b><strong>Post-16 options</strong><small>Your choices after Year 11</small></a><a class="tile" href="#post18"><b>18+</b><strong>Post-18 options</strong><small>Study, apprenticeship or work</small></a><a class="tile" href="#lmi"><b>LMI</b><strong>Local job market</strong><small>Worcestershire and Dudley</small></a>`;
+  $('tiles').innerHTML=SECTIONS.map(s=>{const n=ALL.filter(o=>s.match.includes(o.section)&&!isPast(o)).length;return `<a class="tile" href="#${s.id}"><b>${n}</b><strong>${esc(s.name)}</strong><small>${n===1?'opportunity':'opportunities'} coming up</small></a>`}).join('')+`<a class="tile" href="#post16"><b>VAAT</b><strong>Post-16 options</strong><small>Your choices after Year 11</small></a><a class="tile" href="#post18"><b>18+</b><strong>Post-18 options</strong><small>Study, apprenticeship or work</small></a><a class="tile" href="#unifrog"><b>Log in</b><strong>Unifrog</strong><small>How students and parents sign in</small></a><a class="tile" href="#lmi"><b>LMI</b><strong>Local job market</strong><small>Worcestershire and Dudley</small></a>`;
 }
 function renderAud(){
   $('aud').innerHTML=AUD.map(a=>`<button class="chip" aria-pressed="${a===aud}" data-a="${esc(a)}">${esc(a)}</button>`).join('');
@@ -441,7 +479,8 @@ function renderList(view){
   const sec=SECTIONS.find(s=>s.id===view);
   $('list-title').textContent=sec?sec.name:'Coming up';
   $('list-blurb').textContent=sec?sec.blurb:'Everything coming up next, across every section. Pick a year group to narrow it down.';
-  const pool=ALL.filter(o=>(!sec||o.section===sec.id)&&matches(o));
+  const pool=ALL.filter(o=>(!sec||sec.match.includes(o.section))&&matches(o)&&(!sec||!sec.od||!odOnly||isOD(o)));
+  $('odchip').hidden=!(sec&&sec.od);$('odchip').setAttribute('aria-pressed',odOnly);
   const up=pool.filter(o=>!isPast(o)).sort(byDate);
   const past=pool.filter(isPast).sort((a,b)=>byDate(b,a));
   $('list').innerHTML=up.length?up.map(card).join(''):`<div class="empty">Nothing listed here yet${aud||$('q').value?' for this search':''}. New opportunities are added as they come in, so check back soon.</div>`;
@@ -455,16 +494,19 @@ function bars(id,rows,fmt){
   $(id).innerHTML=rows.map(([n,v])=>`<div class="bar"><div>${esc(n)}<i style="width:${(v/max*100).toFixed(1)}%"></i></div><b>${fmt(v)}</b></div>`).join('');
 }
 function route(){
-  const view=location.hash.slice(1);
-  const lmi=view==='lmi',p16=view==='post16',p18=view==='post18';
+  let view=location.hash.slice(1);
+  if(ALIAS[view]){history.replaceState(null,'','#'+ALIAS[view]);view=ALIAS[view]}
+  const st=STATIC[view];
   renderNav(view);
   $('home-hero').hidden=view!=='';
-  $('view-list').hidden=lmi||p16||p18;$('view-lmi').hidden=!lmi;$('view-p16').hidden=!p16;$('view-p18').hidden=!p18;
-  if(!lmi&&!p16&&!p18)renderList(view);
+  $('view-list').hidden=!!st;
+  for(const [k,id] of Object.entries(STATIC))$(id).hidden=k!==view;
+  if(!st)renderList(view);
   if(view)scrollTo(0,0);
 }
 $('aud').addEventListener('click',e=>{const b=e.target.closest('[data-a]');if(!b)return;aud=aud===b.dataset.a?null:b.dataset.a;try{aud?localStorage.setItem('hc-aud',aud):localStorage.removeItem('hc-aud')}catch(e){}renderAud();route()});
 $('q').addEventListener('input',route);
+$('odchip').addEventListener('click',()=>{odOnly=!odOnly;route()});
 addEventListener('hashchange',route);
 addEventListener('claude:export',e=>e.detail.setRows('#list',ALL.map(o=>({Section:sname(o.section),Title:o.title,Provider:o.provider,Date:o.date,Time:o.time,Audience:(o.audience||[]).join(', '),Details:o.summary,Link:o.link}))));
 bars('worcs-bars',[['Business and professional services',14.3],['Health and care',14.1],['Advanced manufacturing and engineering',10.5],['Construction',5.8],['Agri-tech',5.6]],v=>v+'%');

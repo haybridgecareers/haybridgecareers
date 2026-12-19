@@ -5,8 +5,9 @@
   Copy one of the { ... } blocks below, paste it at the top of the list, and change the details.
   Keep the commas between blocks. Dates are written YYYY-MM-DD.
 
-  section   : "jobs", "apprenticeships", "college", "university" or "opendays"
-              (open days can be for a college or a university; put which in "provider")
+  section   : "jobs", "apprenticeships", "college" or "university"
+              (jobs and apprenticeships share one tab; open days go under "college" or "university"
+               with a type such as "Open day", "Open evening" or "Campus tour")
   type      : a short label, e.g. "Taster day", "Campus tour", "Webinar", "Vacancy", "Open evening"
   audience  : any of "Year 7", "Year 8", "Year 9", "Year 10", "Year 11", "Year 12", "Year 13", "Parents", "Staff"
   date      : the event date, or for a vacancy the closing date (leave "" if there isn't one)
@@ -19,7 +20,7 @@
 
 window.OPPORTUNITIES = [
   {
-    section: "opendays",
+    section: "university",
     title: "Campus tours at Aston University",
     provider: "Aston University",
     type: "Campus tour",
