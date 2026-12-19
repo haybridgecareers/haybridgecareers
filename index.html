@@ -231,6 +231,12 @@ main{padding:32px 0 56px}
 .cmp thead th{background:var(--deep);color:#fff;text-transform:uppercase;font-size:13px;letter-spacing:.02em}
 .cmp tbody th{color:var(--accent)}
 @media(max-width:640px){.cmp thead{display:none}.cmp tr{display:grid;padding:10px 0;border-bottom:1px solid var(--line)}.cmp th,.cmp td{border:0;padding:3px 0}.cmp tbody th{font-size:17px}.cmp td{display:grid;grid-template-columns:7.5em minmax(0,1fr);gap:8px}.cmp td::before{content:attr(data-l);font-weight:600;color:var(--soft)}}
+.money{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,200px),1fr));gap:12px;margin-top:12px}
+.money div{background:var(--brand2);padding:14px 16px;border-top:5px solid var(--teal)}
+.money b{display:block;font-size:28px;color:var(--accent);line-height:1.1}
+.money span{font-size:15px}
+.warn{background:var(--deep);color:#fff;padding:16px 20px;margin:12px 0 4px;border-left:6px solid var(--teal)}
+.warn b{color:var(--teal)}
 .abroad{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:14px;margin-top:12px}
 .abroad .opt h4{margin-top:0}
 </style>
@@ -240,10 +246,17 @@ main{padding:32px 0 56px}
 
     <h3>Step 1: Learn, earn, or both?</h3>
     <div class="opts">
-      <div class="opt"><div class="l">1</div><h4>Study</h4><p class="k">University or college · full or part time</p><dl><dt>Good for you if</dt><dd>you want to study a subject in depth, or need a degree for your career (for example medicine, teaching, law or architecture).</dd><dt>What it involves</dt><dd>a degree at university, or a shorter higher-level course at a college. You can study in the UK or abroad.</dd><dt>Leads to</dt><dd>graduate jobs, further study, or a professional training route.</dd></dl></div>
-      <div class="opt"><div class="l">2</div><h4>Apprenticeship</h4><p class="k">Higher and degree apprenticeships · levels 4 to 7</p><dl><dt>Good for you if</dt><dd>you want a degree-level qualification and real work experience, without tuition fees.</dd><dt>What it involves</dt><dd>a paid job with an employer, with part of your time spent studying at a university or college. Your employer and the government pay for the training.</dd><dt>Leads to</dt><dd>a qualification (up to a full degree or master's), several years' experience, and often a permanent job.</dd></dl></div>
-      <div class="opt"><div class="l">3</div><h4>Work or a gap year</h4><p class="k">Jobs, school-leaver schemes, travel and volunteering</p><dl><dt>Good for you if</dt><dd>you want to start earning, save up, or take time to work out what you want to do next.</dd><dt>What it involves</dt><dd>a job (many big employers run school-leaver schemes with training), or a planned gap year of work, travel or volunteering.</dd><dt>Leads to</dt><dd>experience employers value. You can still apply for university or an apprenticeship later.</dd></dl></div>
+      <div class="opt"><div class="l">1</div><h4>Study</h4><p class="k">University or college · full or part time</p><dl><dt>Good for you if</dt><dd>you want to study a subject in depth, or need a degree for your career (for example medicine, teaching, law or architecture).</dd><dt>What it involves</dt><dd>a degree at university, or a shorter higher-level course at a college. You can study in the UK or abroad.</dd><dt>Leads to</dt><dd>graduate jobs, further study, or a professional training route.</dd><dt>How easy to get a place?</dt><dd>plenty of places. Most UK 18-year-olds who apply get offers, though the most popular courses and universities are very competitive.</dd></dl></div>
+      <div class="opt"><div class="l">2</div><h4>Apprenticeship</h4><p class="k">Higher and degree apprenticeships · levels 4 to 7</p><dl><dt>Good for you if</dt><dd>you want a degree-level qualification and real work experience, without tuition fees.</dd><dt>What it involves</dt><dd>a paid job with an employer, with part of your time spent studying at a university or college. Your employer and the government pay for the training.</dd><dt>Leads to</dt><dd>a qualification (up to a full degree or master's), several years' experience, and often a permanent job.</dd><dt>How easy to get a place?</dt><dd><b>hard.</b> There are far fewer places than at university, and most go to people already in work. School-leaver schemes at big employers get dozens of applications for every place, and many close months before they start.</dd></dl></div>
+      <div class="opt"><div class="l">3</div><h4>Work or a gap year</h4><p class="k">Jobs, school-leaver schemes, travel and volunteering</p><dl><dt>Good for you if</dt><dd>you want to start earning, save up, or take time to work out what you want to do next.</dd><dt>What it involves</dt><dd>a job (many big employers run school-leaver schemes with training), or a planned gap year of work, travel or volunteering.</dd><dt>Leads to</dt><dd>experience employers value. You can still apply for university or an apprenticeship later.</dd><dt>How easy to get a place?</dt><dd>depends on the job and where you live. See the <a href="#lmi">local job market</a> page for which sectors are hiring.</dd></dl></div>
     </div>
+
+    <div class="money" style="margin-top:16px">
+      <div><b>320,570</b><span>UK 18-year-olds got a university or college place through UCAS in 2025</span></div>
+      <div><b>26,780</b><span>people of all ages started a level 6 (degree) apprenticeship in 2024/25, and more than half of all new apprentices were 25 or over</span></div>
+      <div><b>89</b><span>applications on average for every school-leaver vacancy at large employers in 2025</span></div>
+    </div>
+    <p style="color:var(--soft);font-size:15px;margin:8px 0 0">In short: a degree apprenticeship is a real job, with a real recruitment process. Treat it like applying for a competitive job, not a back-up plan.</p>
 
     <h3>Step 2: Compare your options</h3>
     <div class="scroll"><table class="cmp stack">
@@ -272,14 +285,15 @@ main{padding:32px 0 56px}
     </div>
 
     <h3>Year 12 and 13 timeline</h3>
+    <div class="warn"><b>Apprenticeships don't wait.</b> Many of the best degree and higher apprenticeships open in the autumn of Year 13 and close by December or January, often before UCAS's January deadline. Some close as soon as they have enough applicants. Start getting ready in Year 12.</div>
     <div class="tl">
-      <div><b>Year 12</b><span>Research courses, apprenticeships and employers. Go to open days and summer schools, get some work experience, and start your personal statement.</span></div>
-      <div><b>Summer</b><span>UCAS applications open in May for the following year, and many apprenticeship vacancies appear from late summer.</span></div>
+      <div><b>Year 12</b><span>Research courses, apprenticeships and employers. Go to open days and summer schools, and get some work experience. If you're interested in apprenticeships, sign up for alerts on Find an apprenticeship and on employers' own websites, and draft a CV.</span></div>
+      <div><b>Summer Y12</b><span>UCAS applications open in May. Write your personal statement, and practise online tests and video interviews, which most big apprenticeship employers use.</span></div>
+      <div><b>Sept–Dec Y13</b><span>The main window for degree and higher apprenticeship applications at large employers. Apply as soon as schemes open, because many close early. Apply to UCAS alongside them as a back-up.</span></div>
       <div><b>15 Oct</b><span>UCAS deadline for Oxford, Cambridge, and most medicine, dentistry and veterinary courses (15 October 2026 for 2027 entry).</span></div>
-      <div><b>Autumn Y13</b><span>The peak time for degree and higher apprenticeship applications. Many big employers close early, so apply alongside UCAS.</span></div>
-      <div><b>13 Jan</b><span>UCAS equal consideration deadline for most other courses (13 January 2027 for 2027 entry).</span></div>
-      <div><b>Spring</b><span>Apply for student finance, reply to offers, and keep applying for apprenticeships and jobs.</span></div>
-      <div><b>August</b><span>Results day. Confirm your place, or use Clearing to find a course.</span></div>
+      <div><b>13 Jan</b><span>UCAS equal consideration deadline for most other courses (13 January 2027 for 2027 entry). Apprenticeship assessment centres and interviews often happen around now.</span></div>
+      <div><b>Spring–summer</b><span>Apply for student finance and reply to university offers. Smaller and local employers keep advertising apprenticeships right up to the summer, so keep looking.</span></div>
+      <div><b>August</b><span>Results day. Confirm your place, or use Clearing to find a course. Most apprenticeships start in September.</span></div>
     </div>
 
     <h3>Good to know</h3>
@@ -294,7 +308,7 @@ main{padding:32px 0 56px}
       <li><a href="https://www.gov.uk/student-finance-calculator" target="_blank" rel="noopener">Student finance calculator</a>: estimate how much you could get.</li>
       <li><a href="https://www.moneysavingexpert.com/students/should-i-get-student-loan/" target="_blank" rel="noopener">MoneySavingExpert student loans guide</a>: a plain-English explanation of how repayments really work.</li>
     </ul></div>
-    <p class="src">Sources: DfE, <a href="https://www.gov.uk/government/publications/tuition-fees-and-student-support-2026-to-2027-academic-year/changes-to-tuition-fees-2026-to-2027-academic-year-and-2027-to-2028-academic-year">tuition fee changes 2026–28</a>, <a href="https://www.gov.uk/government/news/student-loans-repayment-threshold-announcement">repayment thresholds</a>, <a href="https://www.gov.uk/lifelong-learning-entitlement">Lifelong Learning Entitlement</a>, <a href="https://www.gov.uk/government/publications/maintenance-grants-for-higher-education-students">maintenance grants</a>, <a href="https://www.gov.uk/guidance/study-in-the-european-union">studying in the EU</a>; <a href="https://www.ucas.com/ucas/undergraduate/getting-started/when-apply">UCAS key dates</a>. Checked December 2026.</p>
+    <p class="src">Sources: DfE, <a href="https://www.gov.uk/government/publications/tuition-fees-and-student-support-2026-to-2027-academic-year/changes-to-tuition-fees-2026-to-2027-academic-year-and-2027-to-2028-academic-year">tuition fee changes 2026–28</a>, <a href="https://www.gov.uk/government/news/student-loans-repayment-threshold-announcement">repayment thresholds</a>, <a href="https://www.gov.uk/lifelong-learning-entitlement">Lifelong Learning Entitlement</a>, <a href="https://www.gov.uk/government/publications/maintenance-grants-for-higher-education-students">maintenance grants</a>, <a href="https://www.gov.uk/guidance/study-in-the-european-union">studying in the EU</a>; <a href="https://www.ucas.com/ucas/undergraduate/getting-started/when-apply">UCAS key dates</a>; <a href="https://www.councilofdeans.org.uk/wp-content/uploads/2025/12/101225-UCAS-end-of-cycle-report-briefing.pdf">UCAS 2025 end of cycle data</a>; DfE <a href="https://explore-education-statistics.service.gov.uk/find-statistics/apprenticeships/2024-25">apprenticeship statistics 2024/25</a>; <a href="https://www.fenews.co.uk/skills/ise-apprenticeships-rise-as-graduate-vacancies-drop-8-apprenticeship-hiring-increased-by-8">Institute of Student Employers survey 2025</a>. Checked December 2026.</p>
   </section>
 
   <section id="view-lmi" class="lmi" hidden>
