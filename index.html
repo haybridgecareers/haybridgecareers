@@ -4,16 +4,17 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Haybridge Careers and Opportunities</title>
-<meta name="claude:search" content="A school careers website listing upcoming jobs, apprenticeships, college courses, university courses and open days for students, parents and staff, filterable by year group. It also has a local labour market information page for Worcestershire and Dudley with sector bar charts and key employers. Deep teal and coral design, like a school careers hub or opportunities board.">
+<meta name="claude:search" content="A school careers website listing upcoming jobs, apprenticeships, college courses, university courses and open days for students, parents and staff, filterable by year group. It also has a local labour market information page for Worcestershire and Dudley with sector bar charts and key employers. Sky teal and slate grey design in the style of the school website, with a dashed pathway line from Year 7 to a career, like a school careers hub or opportunities board.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Lexend:wght@400;500;700&display=swap">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Jost:wght@400;500;600;700&display=swap">
 <style>
-/* Change these colours to match the school's branding */
-:root{color-scheme:light dark;--brand:#0f4c5c;--brand2:light-dark(#e6f0f1,#16323a);--accent:#e4572e;--bg:light-dark(#ffffff,#0c1a1f);--card:light-dark(#ffffff,#122a31);--ink:light-dark(#14232a,#e8f0f2);--soft:light-dark(#53656c,#a7b9bf);--line:light-dark(#d5e2e5,#24434c)}
+/* Colours taken from the Haybridge High School website: sky teal and slate grey */
+:root{color-scheme:light dark;--teal:#60b0c9;--slate:#6f777d;--deep:#3d454a;--brand:var(--slate);--brand2:light-dark(#e8f4f8,#1c3038);--accent:light-dark(#2a7a93,#7cc6dc);--btn:#2a7a93;--bg:light-dark(#ffffff,#15191c);--card:light-dark(#ffffff,#1e2428);--ink:light-dark(#1d2327,#eceff1);--soft:light-dark(#5b646a,#a9b2b8);--line:light-dark(#d9e2e6,#323b41)}
 :root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
 *{box-sizing:border-box;min-width:0}
-body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Lexend,system-ui,sans-serif;overflow-x:clip}
-a{color:inherit}h1,h2,h3{line-height:1.1;margin:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.55 Jost,system-ui,sans-serif;overflow-x:clip}
+a{color:inherit}h1,h2,h3{line-height:1.1;margin:0;font-weight:700}
+h1,h2{text-transform:uppercase;letter-spacing:.01em}
 .wrap{max-width:1240px;margin:0 auto;padding:0 20px}
 .scroll{overflow-x:auto}.scroll a{flex:none}
 button,input{font:inherit}:focus-visible{outline:3px solid var(--accent);outline-offset:2px}
@@ -24,36 +25,64 @@ button,input{font:inherit}:focus-visible{outline:3px solid var(--accent);outline
 <body>
 
 <style>
-header{background:var(--brand);color:#fff}
-.top{display:flex;justify-content:space-between;align-items:center;gap:12px;padding:16px 0 10px}
-.logo{font-weight:700;font-size:19px;text-decoration:none}
-.logo span{color:#ffb59e}
-nav{display:flex;gap:6px;padding-bottom:12px}
-nav a{padding:10px 14px;border-radius:999px;text-decoration:none;font-size:15px;white-space:nowrap;min-height:44px;display:flex;align-items:center}
-nav a:hover{background:#ffffff1f}
-nav a[aria-current]{background:#fff;color:var(--brand);font-weight:500}
+.strip{background:var(--teal);color:#0f2a33;font-size:13px;font-weight:600;text-transform:uppercase;letter-spacing:.03em}
+.strip .wrap{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;padding-block:8px}
+.strip a{text-decoration:none}.strip a:hover{text-decoration:underline}
+header{background:var(--slate);color:#fff}
+.top{display:flex;align-items:center;gap:14px;padding:16px 0 8px}
+.logo{display:flex;align-items:center;gap:12px;text-decoration:none}
+.logo svg{flex:none}
+.logo b{display:block;font-size:22px;line-height:1;text-transform:uppercase}
+.logo small{display:block;color:#bfe6f2;font-size:12px;font-weight:600;text-transform:uppercase;letter-spacing:.04em;margin-top:4px}
+nav{display:flex;gap:4px;padding-bottom:10px}
+nav a{padding:10px 14px;text-decoration:none;font-size:15px;font-weight:600;text-transform:uppercase;white-space:nowrap;min-height:44px;display:flex;align-items:center;border-bottom:3px solid transparent}
+nav a:hover{border-bottom-color:#ffffff80}
+nav a[aria-current]{border-bottom-color:var(--teal);color:#fff}
 </style>
+<div class="strip"><div class="wrap"><span>Haybridge High School · Careers and opportunities</span><a href="https://haybridge.worcs.sch.uk/">Back to the school website</a></div></div>
 <header>
   <div class="wrap">
-    <div class="top"><a class="logo" href="#">Haybridge <span>Careers</span></a></div>
+    <div class="top">
+      <a class="logo" href="#" aria-label="Haybridge Careers home">
+        <svg width="52" height="52" viewBox="0 0 52 52" aria-hidden="true"><circle cx="26" cy="26" r="24" fill="none" stroke="#60b0c9" stroke-width="2.5"/><path d="M13 36 C20 34 22 22 30 21 S38 16 40 14" fill="none" stroke="#fff" stroke-width="3" stroke-linecap="round" stroke-dasharray="1 6"/><circle cx="13" cy="36" r="3.5" fill="#fff"/><path d="M40 9 l0 10 M40 9 l7 2.5 -7 2.5" fill="#60b0c9" stroke="#60b0c9" stroke-width="2" stroke-linejoin="round"/></svg>
+        <span><b>Haybridge<br>Careers</b><small>Your future, your pathway</small></span>
+      </a>
+    </div>
     <nav class="scroll" id="nav"></nav>
   </div>
 </header>
 
 <style>
-.hero{background:var(--brand);color:#fff;padding:24px 0 40px}
-.hero h1{font-size:clamp(32px,5vw,50px);max-width:16ch}
-.hero p{color:#d6e7ea;max-width:60ch;margin:14px 0 0;font-size:17px}
-.tiles{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,170px),1fr));gap:12px;margin-top:28px}
-.tile{background:#ffffff14;border:1px solid #ffffff2e;border-radius:14px;padding:16px;text-decoration:none;display:flex;flex-direction:column;gap:4px;min-height:44px}
-.tile:hover{background:#ffffff24}
-.tile b{font-size:30px;font-weight:700;color:#ffb59e}
-.tile small{color:#d6e7ea;font-size:14px}
+.hero{background:var(--deep);color:#fff;padding:34px 0 44px}
+.hero h1{font-size:clamp(34px,5.4vw,54px);max-width:15ch;line-height:1.02}
+.hero p{color:#d8dee2;max-width:60ch;margin:14px 0 0;font-size:18px}
+.path{position:relative;display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:8px;margin:34px 0 8px;padding-top:30px}
+.path::before{content:"";position:absolute;top:11px;left:10%;right:10%;border-top:4px dashed var(--teal)}
+.stop{position:relative;text-align:center;text-decoration:none;padding:0 4px;min-height:44px}
+.stop::before{content:"";position:absolute;top:-30px;left:50%;width:22px;height:22px;margin-left:-11px;border-radius:50%;background:var(--deep);border:4px solid var(--teal)}
+.stop:last-child::before{background:var(--teal)}
+.stop b{display:block;font-size:15px;text-transform:uppercase;color:#bfe6f2}
+.stop span{display:block;font-size:14px;color:#d8dee2;line-height:1.3;margin-top:2px}
+a.stop:hover span{text-decoration:underline}
+.tiles{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,170px),1fr));gap:12px;margin-top:30px}
+.tile{background:#00000033;border-top:4px solid var(--teal);padding:16px 16px 18px;text-decoration:none;display:flex;flex-direction:column;gap:4px;min-height:44px}
+.tile:hover{background:#00000055}
+.tile b{font-size:32px;font-weight:700;color:var(--teal)}
+.tile strong{text-transform:uppercase;font-size:16px}
+.tile small{color:#d8dee2;font-size:14px}
+@media(max-width:640px){.path{grid-template-columns:1fr;gap:14px;padding:0 0 0 34px}.path::before{top:8px;bottom:8px;left:10px;right:auto;border-top:0;border-left:4px dashed var(--teal)}.stop{text-align:left}.stop::before{top:2px;left:-34px;margin:0}}
 </style>
 <section class="hero" id="home-hero">
   <div class="wrap">
     <h1>Your next step starts here</h1>
     <p>Jobs, apprenticeships, college and university courses and open days for Haybridge students, parents and staff, plus what the local job market looks like across Worcestershire and Dudley.</p>
+    <div class="path" aria-label="Your pathway">
+      <div class="stop"><b>Years 7–9</b><span>Explore careers and find out what you enjoy</span></div>
+      <div class="stop"><b>Years 10–11</b><span>GCSEs, work experience and post-16 choices</span></div>
+      <a class="stop" href="#college"><b>Post-16</b><span>Sixth form, college or an apprenticeship</span></a>
+      <a class="stop" href="#university"><b>Post-18</b><span>University, apprenticeship or work</span></a>
+      <a class="stop" href="#jobs"><b>Your career</b><span>See what local employers are looking for</span></a>
+    </div>
     <div class="tiles" id="tiles"></div>
   </div>
 </section>
@@ -66,23 +95,22 @@ main{padding:32px 0 56px}
 .tools{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin-bottom:18px}
 .tools input[type=search]{flex:1 1 220px;padding:11px 14px;border:1px solid var(--line);border-radius:10px;background:var(--card);color:var(--ink);font-size:16px;min-height:44px}
 .chip{border:1px solid var(--line);background:var(--card);color:var(--ink);border-radius:999px;padding:8px 14px;min-height:44px;cursor:pointer;font-size:14px}
-.chip[aria-pressed=true]{background:var(--brand);border-color:var(--brand);color:#fff}
+.chip[aria-pressed=true]{background:var(--btn);border-color:var(--btn);color:#fff}
 .list{display:grid;gap:14px}
-.card{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:18px;display:grid;grid-template-columns:84px minmax(0,1fr);gap:16px}
-.date{background:var(--brand2);border-radius:12px;text-align:center;padding:10px 4px;align-self:start}
-.date b{display:block;font-size:28px;line-height:1;color:var(--brand)}
-:root[data-theme=dark] .date b{color:#8fd3df}@media (prefers-color-scheme:dark){:root:not([data-theme=light]) .date b{color:#8fd3df}}
+.card{background:var(--card);border:1px solid var(--line);border-radius:4px;padding:18px;display:grid;grid-template-columns:84px minmax(0,1fr);gap:16px}
+.date{background:var(--brand2);border-top:4px solid var(--teal);text-align:center;padding:10px 4px;align-self:start}
+.date b{display:block;font-size:30px;line-height:1;color:var(--accent)}
 .date span{font-size:13px;color:var(--soft)}
 .card h3{font-size:19px;margin-bottom:4px}
 .meta{color:var(--soft);font-size:14px;margin:0 0 8px}
 .card p{margin:0 0 10px}
 .tags{display:flex;flex-wrap:wrap;gap:6px;margin-bottom:12px}
 .tag{font-size:13px;padding:3px 10px;border-radius:999px;background:var(--brand2)}
-.tag.t{background:var(--accent);color:#fff}
-.go{display:inline-flex;align-items:center;min-height:44px;padding:0 18px;border-radius:10px;background:var(--accent);color:#fff;text-decoration:none;font-weight:500}
+.tag.t{background:var(--btn);color:#fff}
+.go{display:inline-flex;align-items:center;min-height:44px;padding:0 18px;border-radius:10px;background:var(--btn);color:#fff;text-decoration:none;font-weight:600;text-transform:uppercase;font-size:15px}
 .empty{border:2px dashed var(--line);border-radius:16px;padding:24px;color:var(--soft)}
-.links{margin-top:26px;background:var(--brand2);border-radius:16px;padding:18px 20px}
-.links h3{font-size:16px;margin-bottom:8px}
+.links{margin-top:26px;background:var(--brand2);border-left:5px solid var(--teal);padding:18px 20px}
+.links h3{font-size:16px;margin-bottom:8px;text-transform:uppercase}
 .links ul{margin:0;padding-left:18px}.links li{margin:4px 0}
 .past{margin-top:20px}
 @media(max-width:520px){.card{grid-template-columns:1fr}.date{display:flex;gap:8px;align-items:baseline;justify-content:center}.date b{font-size:22px;display:inline}}
@@ -103,8 +131,8 @@ main{padding:32px 0 56px}
 .lmi h2{font-size:clamp(26px,3.6vw,36px)}
 .lead{color:var(--soft);max-width:66ch;margin:8px 0 24px}
 .areas{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,480px),1fr));gap:20px}
-.area{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:22px}
-.area h3{font-size:24px;margin-bottom:4px}
+.area{background:var(--card);border:1px solid var(--line);border-top:5px solid var(--teal);padding:22px}
+.area h3{font-size:24px;margin-bottom:4px;text-transform:uppercase}
 .big{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,130px),1fr));gap:10px;margin:16px 0}
 .big div{background:var(--brand2);border-radius:12px;padding:12px}
 .big b{display:block;font-size:26px;color:var(--accent)}
@@ -112,14 +140,14 @@ main{padding:32px 0 56px}
 .bars{margin:10px 0 18px}
 .bar{display:grid;grid-template-columns:minmax(0,1fr) 64px;gap:8px;align-items:center;margin:8px 0}
 .bar div{font-size:14px}
-.bar i{display:block;height:10px;border-radius:5px;background:var(--brand);margin-top:4px}
-.bar:first-child i{background:var(--accent)}
+.bar i{display:block;height:10px;border-radius:5px;background:var(--teal);margin-top:4px}
+.bar:first-child i{background:var(--btn)}
 .bar b{text-align:right;font-size:14px}
 .area h4{font-size:16px;margin:18px 0 6px}
 .area ul{margin:0;padding-left:18px}.area li{margin:6px 0}
 .src{font-size:13px;color:var(--soft);margin-top:14px}
 .how{margin-top:24px;display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,240px),1fr));gap:14px}
-.how div{border-left:4px solid var(--accent);padding:4px 0 4px 14px}
+.how div{border-left:4px solid var(--teal);padding:4px 0 4px 14px}
 .how b{display:block;margin-bottom:4px}
 </style>
   <section id="view-lmi" class="lmi" hidden>
@@ -175,7 +203,7 @@ main{padding:32px 0 56px}
 </main>
 
 <style>
-footer{background:var(--brand);color:#d6e7ea;padding:22px 0;font-size:14px}
+footer{background:var(--slate);color:#eef1f3;padding:22px 0;font-size:15px;border-top:6px solid var(--teal)}
 </style>
 <footer><div class="wrap">Haybridge Careers. Spotted an opportunity we should share? Tell the careers lead.</div></footer>
 
@@ -223,7 +251,7 @@ function renderNav(view){
   $('nav').innerHTML=[['','Home'],...SECTIONS.map(s=>[s.id,s.name]),['lmi','Local job market']].map(([id,n])=>`<a href="#${id}"${id===view?' aria-current="page"':''}>${esc(n)}</a>`).join('');
 }
 function renderTiles(){
-  $('tiles').innerHTML=SECTIONS.map(s=>{const n=ALL.filter(o=>o.section===s.id&&!isPast(o)).length;return `<a class="tile" href="#${s.id}"><b>${n}</b>${esc(s.name)}<small>${n===1?'opportunity':'opportunities'} coming up</small></a>`}).join('')+`<a class="tile" href="#lmi"><b>LMI</b>Local job market<small>Worcestershire and Dudley</small></a>`;
+  $('tiles').innerHTML=SECTIONS.map(s=>{const n=ALL.filter(o=>o.section===s.id&&!isPast(o)).length;return `<a class="tile" href="#${s.id}"><b>${n}</b><strong>${esc(s.name)}</strong><small>${n===1?'opportunity':'opportunities'} coming up</small></a>`}).join('')+`<a class="tile" href="#lmi"><b>LMI</b><strong>Local job market</strong><small>Worcestershire and Dudley</small></a>`;
 }
 function renderAud(){
   $('aud').innerHTML=AUD.map(a=>`<button class="chip" aria-pressed="${a===aud}" data-a="${esc(a)}">${esc(a)}</button>`).join('');
