@@ -451,7 +451,7 @@ const sname=id=>(SECTIONS.find(s=>s.match.includes(id))||{}).name||'';
 
 function card(o){
   const d=day(o.date);
-  const dt=d?`<div class="date"><span>${DAYS[d.getDay()]}</span><b>${d.getDate()}</b><span>${MON[d.getMonth()]} ${d.getFullYear()}</span></div>`:`<div class="date"><span>Any time</span></div>`;
+  const dt=d?`<div class="date"><span>${o.dateIs==='closes'?'Closes':DAYS[d.getDay()]}</span><b>${d.getDate()}</b><span>${MON[d.getMonth()]} ${d.getFullYear()}</span></div>`:`<div class="date"><span>Any time</span></div>`;
   const meta=[o.provider,o.time,o.location].filter(Boolean).map(esc).join(' · ');
   const tags=`<span class="tag t">${esc(o.type||sname(o.section))}</span>`+(o.audience||[]).map(a=>`<span class="tag">${esc(a)}</span>`).join('');
   const closes=o.closes?`<p><b>Book or apply by ${esc(o.closes.split('-').reverse().join('/'))}</b></p>`:'';

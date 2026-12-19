@@ -13,12 +13,41 @@
   date      : the event date, or for a vacancy the closing date (leave "" if there isn't one)
   endDate   : optional, for things that run over several dates
   closes    : optional booking / application deadline
+  dateIs    : optional; write "closes" when "date" is an application deadline rather than an event day
   link      : the booking or information page
 
   Anything whose date (or endDate) has passed moves to "Past" automatically.
 */
 
 window.OPPORTUNITIES = [
+  {
+    section: "university",
+    title: "UniFest 2027: free university summer schools",
+    provider: "Aimhigher West Midlands",
+    type: "Summer school",
+    audience: ["Year 10", "Parents"],
+    date: "2027-03-12",
+    dateIs: "closes",
+    time: "Apply by 12 March 2027 · summer schools run in June and July 2027",
+    location: "Aston, Birmingham City, Worcester, University College Birmingham or Birmingham",
+    summary: "Free summer schools for eligible Year 10 students, aimed at those less likely to consider university. Choose from STEM and Healthcare (Aston), Computing, Coding and Cybersecurity (Birmingham City), Crime Scene to Courtroom (Worcester), Apprenticeships and Vocational Pathways (University College Birmingham) or Your Future, Your Choice (University of Birmingham). Apply online with a parent or carer, and let the careers lead know you've applied. Places are limited, and there's an assembly about it in February.",
+    link: "https://aimhigherwm.ac.uk/unifest/",
+    added: "2026-12-19"
+  },
+  {
+    section: "apprenticeships",
+    title: "BBC apprenticeships, starting September 2027",
+    provider: "BBC",
+    type: "Apprenticeship",
+    audience: ["Year 13"],
+    date: "2026-11-24",
+    dateIs: "closes",
+    time: "Applications opened 3 November and closed 24 November 2026",
+    location: "Locations across the UK, including Wood Norton near Evesham",
+    summary: "Paid apprenticeships from level 2 to degree level in journalism, production, business, digital, data and technology, and engineering and operations. You must be 18 by the September start. Applications were open for only three weeks, so for next year sign up for the BBC's early careers alerts in the summer and apply as soon as schemes open.",
+    link: "https://careers.bbc.co.uk",
+    added: "2026-12-19"
+  },
   {
     section: "university",
     title: "Campus tours at Aston University",
