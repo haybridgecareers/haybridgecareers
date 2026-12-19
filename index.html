@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Haybridge Careers and Opportunities</title>
-<meta name="claude:search" content="A school careers website listing upcoming jobs, apprenticeships, college courses, university courses and open days for students, parents and staff, filterable by year group. It also has a local labour market information page for Worcestershire and Dudley with sector bar charts and key employers. Sky teal and slate grey design in the style of the school website, with a dashed pathway line from Year 7 to a career. Includes a post-16 options guide explaining level 2 Foundation and Occupational Certificates and the level 3 VAAT routes: V Levels, apprenticeships, A Levels and T Levels, like a school careers hub or opportunities board.">
+<meta name="claude:search" content="A school careers website listing upcoming jobs, apprenticeships, colleges, universities and open days for students, parents and staff, filterable by year group. It also has a local labour market information page for Worcestershire and Dudley with sector bar charts and key employers. Sky teal and slate grey design in the style of the school website, with a dashed pathway line from Year 7 to a career. Includes a post-16 options guide explaining level 2 Foundation and Occupational Certificates and the level 3 VAAT routes: V Levels, apprenticeships, A Levels and T Levels, plus a post-18 options guide covering university, degree apprenticeships, work, student finance and studying abroad, like a school careers hub or opportunities board.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Jost:wght@400;500;600;700&display=swap">
 <style>
@@ -65,7 +65,8 @@ nav a[aria-current]{border-bottom-color:var(--teal);color:#fff}
 .stop b{display:block;font-size:15px;text-transform:uppercase;color:#bfe6f2}
 .stop span{display:block;font-size:14px;color:#d8dee2;line-height:1.3;margin-top:2px}
 a.stop:hover span{text-decoration:underline}
-.tiles{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,150px),1fr));gap:12px;margin-top:30px}
+.tiles{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px;margin-top:30px}
+@media(max-width:760px){.tiles{grid-template-columns:repeat(2,minmax(0,1fr))}}
 .tile{background:#00000033;border-top:4px solid var(--teal);padding:16px 16px 18px;text-decoration:none;display:flex;flex-direction:column;gap:4px;min-height:44px}
 .tile:hover{background:#00000055}
 .tile b{font-size:32px;font-weight:700;color:var(--teal)}
@@ -81,7 +82,7 @@ a.stop:hover span{text-decoration:underline}
       <div class="stop"><b>Years 7–9</b><span>Explore careers and find out what you enjoy</span></div>
       <div class="stop"><b>Years 10–11</b><span>GCSEs, work experience and post-16 choices</span></div>
       <a class="stop" href="#post16"><b>Post-16</b><span>Sixth form, college or an apprenticeship</span></a>
-      <a class="stop" href="#university"><b>Post-18</b><span>University, apprenticeship or work</span></a>
+      <a class="stop" href="#post18"><b>Post-18</b><span>University, apprenticeship or work</span></a>
       <a class="stop" href="#jobs"><b>Your career</b><span>See what local employers are looking for</span></a>
     </div>
     <div class="tiles" id="tiles"></div>
@@ -219,9 +220,88 @@ main{padding:32px 0 56px}
     <ul class="tips">
       <li>If you don't get a grade 4 in English or maths, you'll carry on studying it after Year 11 alongside your main course.</li>
       <li>There is no wrong door. Level 2 can lead to level 3, and every level 3 route can lead to university, an apprenticeship or a job.</li>
-      <li>Go to open days. Entry requirements and the courses on offer vary between sixth forms and colleges, so check the <a href="#opendays">open days</a> and <a href="#college">college courses</a> pages.</li>
+      <li>Go to open days. Entry requirements and the courses on offer vary between sixth forms and colleges, so check the <a href="#opendays">open days</a> and <a href="#college">colleges</a> pages.</li>
     </ul>
     <p class="src">Sources: Department for Education, <a href="https://www.gov.uk/government/publications/post-16-pathways-implementation-plan/post-16-pathways-implementation-plan">Post-16 pathways implementation plan</a>; <a href="https://www.gov.uk/guidance/qualification-funding-approval/post-16-pathways-reform">post-16 pathways reform</a>. Subjects and dates may still change. Checked December 2026.</p>
+  </section>
+
+<style>
+.cmp{width:100%;border-collapse:collapse;margin-top:12px;font-size:15px}
+.cmp th,.cmp td{text-align:left;padding:10px 8px;border-bottom:1px solid var(--line);vertical-align:top}
+.cmp thead th{background:var(--deep);color:#fff;text-transform:uppercase;font-size:13px;letter-spacing:.02em}
+.cmp tbody th{color:var(--accent)}
+@media(max-width:640px){.cmp thead{display:none}.cmp tr{display:grid;padding:10px 0;border-bottom:1px solid var(--line)}.cmp th,.cmp td{border:0;padding:3px 0}.cmp tbody th{font-size:17px}.cmp td{display:grid;grid-template-columns:7.5em minmax(0,1fr);gap:8px}.cmp td::before{content:attr(data-l);font-weight:600;color:var(--soft)}}
+.money{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,200px),1fr));gap:12px;margin-top:12px}
+.money div{background:var(--brand2);padding:14px 16px;border-top:5px solid var(--teal)}
+.money b{display:block;font-size:28px;color:var(--accent);line-height:1.1}
+.money span{font-size:15px}
+.abroad{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:14px;margin-top:12px}
+.abroad .opt h4{margin-top:0}
+</style>
+  <section id="view-p18" class="p16" hidden>
+    <h2>Post-18 options</h2>
+    <p class="lead">After sixth form or college, every route comes down to one question: do you want to <b>learn</b>, <b>earn</b>, or <b>both</b>? Then pick the level that fits you.</p>
+
+    <h3>Step 1: Learn, earn, or both?</h3>
+    <div class="opts">
+      <div class="opt"><div class="l">1</div><h4>Study</h4><p class="k">University or college · full or part time</p><dl><dt>Good for you if</dt><dd>you want to study a subject in depth, or need a degree for your career (for example medicine, teaching, law or architecture).</dd><dt>What it involves</dt><dd>a degree at university, or a shorter higher-level course at a college. You can study in the UK or abroad.</dd><dt>Leads to</dt><dd>graduate jobs, further study, or a professional training route.</dd></dl></div>
+      <div class="opt"><div class="l">2</div><h4>Earn and learn</h4><p class="k">Higher and degree apprenticeships · levels 4 to 7</p><dl><dt>Good for you if</dt><dd>you want a degree-level qualification and real work experience, without tuition fees.</dd><dt>What it involves</dt><dd>a paid job with an employer, with part of your time spent studying at a university or college. Your employer and the government pay for the training.</dd><dt>Leads to</dt><dd>a qualification (up to a full degree or master's), several years' experience, and often a permanent job.</dd></dl></div>
+      <div class="opt"><div class="l">3</div><h4>Work or a gap year</h4><p class="k">Jobs, school-leaver schemes, travel and volunteering</p><dl><dt>Good for you if</dt><dd>you want to start earning, save up, or take time to work out what you want to do next.</dd><dt>What it involves</dt><dd>a job (many big employers run school-leaver schemes with training), or a planned gap year of work, travel or volunteering.</dd><dt>Leads to</dt><dd>experience employers value. You can still apply for university or an apprenticeship later.</dd></dl></div>
+    </div>
+
+    <h3>Step 2: Which level?</h3>
+    <div class="levels">
+      <div class="lv"><strong>Level 4–5 · 1 to 2 years</strong><p>Higher Technical Qualifications (HTQs), HNCs, HNDs and foundation degrees, usually at a college or university, and higher apprenticeships. Practical and job-focused, and many let you top up to a full degree later.</p></div>
+      <div class="lv"><strong>Level 6 · 3 to 4 years</strong><p>A bachelor's degree (BA, BSc and so on), or a degree apprenticeship. Some courses add a placement year in industry or a year abroad.</p></div>
+      <div class="lv"><strong>Level 7 · later on</strong><p>Master's degrees and some apprenticeships, usually after a first degree. Some degrees, such as many in engineering or science, include a master's year.</p></div>
+    </div>
+
+    <h3>Side by side</h3>
+    <div class="scroll"><table class="cmp stack">
+      <thead><tr><th>Route</th><th>How long</th><th>Tuition fees</th><th>Paid a wage?</th><th>You finish with</th></tr></thead>
+      <tbody>
+        <tr><th>University degree</th><td>3–4 years</td><td>Up to £10,050 a year (2027 starters), covered by a student loan</td><td>No, though many students work part time</td><td>A degree</td></tr>
+        <tr><th>Degree apprenticeship</th><td>3–5 years</td><td>None</td><td>Yes</td><td>A degree and years of work experience</td></tr>
+        <tr><th>Level 4–5 course</th><td>1–2 years</td><td>Usually lower than a degree, and student finance can help</td><td>No</td><td>An HTQ, HNC, HND or foundation degree</td></tr>
+        <tr><th>Higher apprenticeship</th><td>1–2+ years</td><td>None</td><td>Yes</td><td>A level 4–5 qualification and experience</td></tr>
+        <tr><th>Job or school-leaver scheme</th><td>You choose</td><td>None</td><td>Yes</td><td>Experience, and sometimes qualifications</td></tr>
+      </tbody>
+    </table></div>
+
+    <h3>Money made simple</h3>
+    <div class="money">
+      <div><b>£10,050</b><span>the most English universities can charge a year for courses in 2027/28 (£9,790 in 2026/27)</span></div>
+      <div><b>£0 upfront</b><span>a tuition fee loan pays your fees straight to the university, and a maintenance loan helps with living costs</span></div>
+      <div><b>9%</b><span>of what you earn above the repayment threshold (£25,000 now, £26,025 from April 2027). Earn less and you repay nothing</span></div>
+      <div><b>2027</b><span>student finance is moving to the new Lifelong Learning Entitlement, funding worth up to four years of study that you can use across your working life</span></div>
+    </div>
+    <p style="color:var(--soft);font-size:15px">Maintenance grants that you don't pay back are returning in 2028/29 for students from lower-income households on priority courses. To learn more, book the <a href="#university">Student Finance Made Easy webinar</a>.</p>
+
+    <h3>Studying abroad</h3>
+    <p style="margin:0">Fancy studying somewhere new? There are two main ways to do it.</p>
+    <div class="abroad">
+      <div class="opt"><h4>Part of your UK degree <span class="new">Erasmus+ from 2027</span></h4><dl><dt>How it works</dt><dd>many UK degrees offer a semester or a year at a partner university abroad, or a work placement overseas.</dd><dt>Funding</dt><dd>the UK rejoins Erasmus+ from the 2027/28 academic year, which brings grants for study and placements in Europe and no extra fees at the partner university. The UK's own Turing Scheme runs until then.</dd><dt>Tip</dt><dd>when choosing courses on UCAS, look for "with a year abroad" or "study abroad options".</dd></dl></div>
+      <div class="opt"><h4>A whole degree abroad</h4><dl><dt>Ireland</dt><dd>British students are covered by the Common Travel Area, so there's no visa and fees are treated like those of local students. You apply through the CAO, not UCAS.</dd><dt>Europe</dt><dd>hundreds of degrees are taught in English, for example in the Netherlands, Germany and Scandinavia. UK students now pay international fees, but these vary from very low at German public universities to several thousand euros elsewhere.</dd><dt>Further afield</dt><dd>the USA, Canada and Australia are popular but usually much more expensive. Look into scholarships early.</dd><dt>Watch out</dt><dd>you can't get a Student Finance England loan for a course taught mainly abroad, and you may need a visa and health insurance.</dd></dl></div>
+    </div>
+
+    <h3>Year 12 and 13 timeline</h3>
+    <div class="tl">
+      <div><b>Year 12</b><span>Research courses, apprenticeships and employers. Go to open days and summer schools, get some work experience, and start your personal statement.</span></div>
+      <div><b>Summer</b><span>UCAS applications open in May for the following year, and many apprenticeship vacancies appear from late summer.</span></div>
+      <div><b>15 Oct</b><span>UCAS deadline for Oxford, Cambridge, and most medicine, dentistry and veterinary courses (15 October 2026 for 2027 entry).</span></div>
+      <div><b>Autumn Y13</b><span>The peak time for degree and higher apprenticeship applications. Many big employers close early, so apply alongside UCAS.</span></div>
+      <div><b>13 Jan</b><span>UCAS equal consideration deadline for most other courses (13 January 2027 for 2027 entry).</span></div>
+      <div><b>Spring</b><span>Apply for student finance, reply to offers, and keep applying for apprenticeships and jobs.</span></div>
+      <div><b>August</b><span>Results day. Confirm your place, or use Clearing to find a course.</span></div>
+    </div>
+
+    <h3>Good to know</h3>
+    <ul class="tips">
+      <li>There's no wrong door. You can start at level 4 and top up later, switch from work to study, or apply to university after a gap year.</li>
+      <li>You can apply for university and apprenticeships at the same time, so keep your options open.</li>
+      <li>See what's coming up on the <a href="#university">universities</a>, <a href="#apprenticeships">apprenticeships</a> and <a href="#opendays">open days</a> pages.</li>
+    </ul>
+    <p class="src">Sources: DfE, <a href="https://www.gov.uk/government/publications/tuition-fees-and-student-support-2026-to-2027-academic-year/changes-to-tuition-fees-2026-to-2027-academic-year-and-2027-to-2028-academic-year">tuition fee changes 2026–28</a>, <a href="https://www.gov.uk/government/news/student-loans-repayment-threshold-announcement">repayment thresholds</a>, <a href="https://www.gov.uk/lifelong-learning-entitlement">Lifelong Learning Entitlement</a>, <a href="https://www.gov.uk/government/publications/maintenance-grants-for-higher-education-students">maintenance grants</a>, <a href="https://www.gov.uk/guidance/study-in-the-european-union">studying in the EU</a>; <a href="https://www.ucas.com/ucas/undergraduate/getting-started/when-apply">UCAS key dates</a>. Checked December 2026.</p>
   </section>
 
   <section id="view-lmi" class="lmi" hidden>
@@ -287,8 +367,8 @@ footer{background:var(--slate);color:#eef1f3;padding:22px 0;font-size:15px;borde
 const SECTIONS=[
  {id:'jobs',name:'Jobs',blurb:'Part-time jobs, vacancies and work experience.',links:[['Find a job (GOV.UK)','https://www.gov.uk/find-a-job'],['National Careers Service','https://nationalcareers.service.gov.uk']]},
  {id:'apprenticeships',name:'Apprenticeships',blurb:'Earn while you learn: apprenticeship vacancies and events.',links:[['Find an apprenticeship (GOV.UK)','https://www.gov.uk/apply-apprenticeship'],['Amazing Apprenticeships','https://amazingapprenticeships.com']]},
- {id:'college',name:'College courses',blurb:'Post-16 courses, T Levels and college events.',links:[['T Levels','https://www.tlevels.gov.uk'],['Dudley College','https://www.dudleycol.ac.uk'],['Heart of Worcestershire College','https://www.howcollege.ac.uk']]},
- {id:'university',name:'University courses',blurb:'Degree courses, taster days, summer schools and student finance.',links:[['UCAS','https://www.ucas.com'],['Discover Uni','https://discoveruni.gov.uk']]},
+ {id:'college',name:'Colleges',blurb:'College courses, T Levels and college events.',links:[['T Levels','https://www.tlevels.gov.uk'],['Dudley College','https://www.dudleycol.ac.uk'],['Heart of Worcestershire College','https://www.howcollege.ac.uk']]},
+ {id:'university',name:'Universities',blurb:'Degree courses, taster days, summer schools and student finance.',links:[['UCAS','https://www.ucas.com'],['Discover Uni','https://discoveruni.gov.uk']]},
  {id:'opendays',name:'Open days',blurb:'College and university open days, open evenings and campus tours.',links:[['UCAS open days search','https://www.ucas.com/undergraduate/what-and-where-study/open-days-and-events']]}
 ];
 const AUD=['Year 7–9','Year 10–11','Year 12–13','Parents','Staff'];
@@ -322,10 +402,10 @@ function matches(o){
 const byDate=(a,b)=>(day(a.date)||9e15)-(day(b.date)||9e15);
 
 function renderNav(view){
-  $('nav').innerHTML=[['','Home'],['post16','Post-16 options'],...SECTIONS.map(s=>[s.id,s.name]),['lmi','Local job market']].map(([id,n])=>`<a href="#${id}"${id===view?' aria-current="page"':''}>${esc(n)}</a>`).join('');
+  $('nav').innerHTML=[['','Home'],['post16','Post-16 options'],['post18','Post-18 options'],...SECTIONS.map(s=>[s.id,s.name]),['lmi','Local job market']].map(([id,n])=>`<a href="#${id}"${id===view?' aria-current="page"':''}>${esc(n)}</a>`).join('');
 }
 function renderTiles(){
-  $('tiles').innerHTML=SECTIONS.map(s=>{const n=ALL.filter(o=>o.section===s.id&&!isPast(o)).length;return `<a class="tile" href="#${s.id}"><b>${n}</b><strong>${esc(s.name)}</strong><small>${n===1?'opportunity':'opportunities'} coming up</small></a>`}).join('')+`<a class="tile" href="#post16"><b>VAAT</b><strong>Post-16 options</strong><small>Your choices after Year 11</small></a><a class="tile" href="#lmi"><b>LMI</b><strong>Local job market</strong><small>Worcestershire and Dudley</small></a>`;
+  $('tiles').innerHTML=SECTIONS.map(s=>{const n=ALL.filter(o=>o.section===s.id&&!isPast(o)).length;return `<a class="tile" href="#${s.id}"><b>${n}</b><strong>${esc(s.name)}</strong><small>${n===1?'opportunity':'opportunities'} coming up</small></a>`}).join('')+`<a class="tile" href="#post16"><b>VAAT</b><strong>Post-16 options</strong><small>Your choices after Year 11</small></a><a class="tile" href="#post18"><b>18+</b><strong>Post-18 options</strong><small>Study, earn and learn, or work</small></a><a class="tile" href="#lmi"><b>LMI</b><strong>Local job market</strong><small>Worcestershire and Dudley</small></a>`;
 }
 function renderAud(){
   $('aud').innerHTML=AUD.map(a=>`<button class="chip" aria-pressed="${a===aud}" data-a="${esc(a)}">${esc(a)}</button>`).join('');
@@ -349,11 +429,11 @@ function bars(id,rows,fmt){
 }
 function route(){
   const view=location.hash.slice(1);
-  const lmi=view==='lmi',p16=view==='post16';
+  const lmi=view==='lmi',p16=view==='post16',p18=view==='post18';
   renderNav(view);
   $('home-hero').hidden=view!=='';
-  $('view-list').hidden=lmi||p16;$('view-lmi').hidden=!lmi;$('view-p16').hidden=!p16;
-  if(!lmi&&!p16)renderList(view);
+  $('view-list').hidden=lmi||p16||p18;$('view-lmi').hidden=!lmi;$('view-p16').hidden=!p16;$('view-p18').hidden=!p18;
+  if(!lmi&&!p16&&!p18)renderList(view);
   if(view)scrollTo(0,0);
 }
 $('aud').addEventListener('click',e=>{const b=e.target.closest('[data-a]');if(!b)return;aud=aud===b.dataset.a?null:b.dataset.a;try{aud?localStorage.setItem('hc-aud',aud):localStorage.removeItem('hc-aud')}catch(e){}renderAud();route()});
@@ -363,6 +443,7 @@ addEventListener('claude:export',e=>e.detail.setRows('#list',ALL.map(o=>({Sectio
 bars('worcs-bars',[['Business and professional services',14.3],['Health and care',14.1],['Advanced manufacturing and engineering',10.5],['Construction',5.8],['Agri-tech',5.6]],v=>v+'%');
 bars('dudley-bars',[['Admin, business, ICT, finance and professional',117000],['Retail and wholesale',95000],['Health and social care',90000],['Manufacturing',69000]],v=>Math.round(v/1000)+'k');
 bars('size-bars',[['T Level',1080],['Occupational Certificate',630],['A Level (each)',360],['V Level (each)',360],['Foundation Certificate',270]],v=>v+' hrs');
+document.querySelectorAll('.cmp').forEach(t=>{const h=[...t.tHead.rows[0].cells].map(c=>c.textContent);[...t.tBodies[0].rows].forEach(r=>[...r.cells].forEach((c,i)=>{if(c.tagName==='TD')c.dataset.l=h[i]}))});
 renderTiles();renderAud();route();
 }
 </script>
