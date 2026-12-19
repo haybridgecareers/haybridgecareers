@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Haybridge Careers and Opportunities</title>
-<meta name="claude:search" content="A school careers website listing upcoming jobs, apprenticeships, college courses, university courses and open days for students, parents and staff, filterable by year group. It also has a local labour market information page for Worcestershire and Dudley with sector bar charts and key employers. Sky teal and slate grey design in the style of the school website, with a dashed pathway line from Year 7 to a career, like a school careers hub or opportunities board.">
+<meta name="claude:search" content="A school careers website listing upcoming jobs, apprenticeships, college courses, university courses and open days for students, parents and staff, filterable by year group. It also has a local labour market information page for Worcestershire and Dudley with sector bar charts and key employers. Sky teal and slate grey design in the style of the school website, with a dashed pathway line from Year 7 to a career. Includes a post-16 options guide explaining level 2 Foundation and Occupational Certificates and the level 3 VAAT routes: V Levels, apprenticeships, A Levels and T Levels, like a school careers hub or opportunities board.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Jost:wght@400;500;600;700&display=swap">
 <style>
@@ -30,10 +30,11 @@ button,input{font:inherit}:focus-visible{outline:3px solid var(--accent);outline
 .strip a{text-decoration:none}.strip a:hover{text-decoration:underline}
 header{background:var(--slate);color:#fff}
 .top{display:flex;align-items:center;gap:14px;padding:16px 0 8px}
-.logo{display:flex;align-items:center;gap:12px;text-decoration:none}
-.logo svg{flex:none}
-.logo b{display:block;font-size:22px;line-height:1;text-transform:uppercase}
-.logo small{display:block;color:#bfe6f2;font-size:12px;font-weight:600;text-transform:uppercase;letter-spacing:.04em;margin-top:4px}
+.logo{display:flex;align-items:center;gap:16px;text-decoration:none;flex-wrap:wrap}
+.logo img{display:block;height:auto;max-width:100%}
+.cl{border-left:3px solid var(--teal);padding-left:16px}
+.cl b{display:block;font-size:26px;line-height:1;text-transform:uppercase}
+.cl small{display:block;color:#bfe6f2;font-size:12px;font-weight:600;text-transform:uppercase;letter-spacing:.04em;margin-top:5px}
 nav{display:flex;gap:4px;padding-bottom:10px}
 nav a{padding:10px 14px;text-decoration:none;font-size:15px;font-weight:600;text-transform:uppercase;white-space:nowrap;min-height:44px;display:flex;align-items:center;border-bottom:3px solid transparent}
 nav a:hover{border-bottom-color:#ffffff80}
@@ -43,9 +44,9 @@ nav a[aria-current]{border-bottom-color:var(--teal);color:#fff}
 <header>
   <div class="wrap">
     <div class="top">
-      <a class="logo" href="#" aria-label="Haybridge Careers home">
-        <svg width="52" height="52" viewBox="0 0 52 52" aria-hidden="true"><circle cx="26" cy="26" r="24" fill="none" stroke="#60b0c9" stroke-width="2.5"/><path d="M13 36 C20 34 22 22 30 21 S38 16 40 14" fill="none" stroke="#fff" stroke-width="3" stroke-linecap="round" stroke-dasharray="1 6"/><circle cx="13" cy="36" r="3.5" fill="#fff"/><path d="M40 9 l0 10 M40 9 l7 2.5 -7 2.5" fill="#60b0c9" stroke="#60b0c9" stroke-width="2" stroke-linejoin="round"/></svg>
-        <span><b>Haybridge<br>Careers</b><small>Your future, your pathway</small></span>
+      <a class="logo" href="#" aria-label="Haybridge High School Careers home">
+        <img src="img/haybridge-logo.png" alt="Haybridge High School" width="229" height="71">
+        <span class="cl"><b>Careers</b><small>Your future, your pathway</small></span>
       </a>
     </div>
     <nav class="scroll" id="nav"></nav>
@@ -64,7 +65,7 @@ nav a[aria-current]{border-bottom-color:var(--teal);color:#fff}
 .stop b{display:block;font-size:15px;text-transform:uppercase;color:#bfe6f2}
 .stop span{display:block;font-size:14px;color:#d8dee2;line-height:1.3;margin-top:2px}
 a.stop:hover span{text-decoration:underline}
-.tiles{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,170px),1fr));gap:12px;margin-top:30px}
+.tiles{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,150px),1fr));gap:12px;margin-top:30px}
 .tile{background:#00000033;border-top:4px solid var(--teal);padding:16px 16px 18px;text-decoration:none;display:flex;flex-direction:column;gap:4px;min-height:44px}
 .tile:hover{background:#00000055}
 .tile b{font-size:32px;font-weight:700;color:var(--teal)}
@@ -79,7 +80,7 @@ a.stop:hover span{text-decoration:underline}
     <div class="path" aria-label="Your pathway">
       <div class="stop"><b>Years 7–9</b><span>Explore careers and find out what you enjoy</span></div>
       <div class="stop"><b>Years 10–11</b><span>GCSEs, work experience and post-16 choices</span></div>
-      <a class="stop" href="#college"><b>Post-16</b><span>Sixth form, college or an apprenticeship</span></a>
+      <a class="stop" href="#post16"><b>Post-16</b><span>Sixth form, college or an apprenticeship</span></a>
       <a class="stop" href="#university"><b>Post-18</b><span>University, apprenticeship or work</span></a>
       <a class="stop" href="#jobs"><b>Your career</b><span>See what local employers are looking for</span></a>
     </div>
@@ -150,6 +151,79 @@ main{padding:32px 0 56px}
 .how div{border-left:4px solid var(--teal);padding:4px 0 4px 14px}
 .how b{display:block;margin-bottom:4px}
 </style>
+<style>
+.p16 h2{font-size:clamp(26px,3.6vw,36px)}
+.p16 h3{font-size:22px;text-transform:uppercase;margin:34px 0 6px}
+.must{background:var(--deep);color:#fff;padding:18px 20px;margin:18px 0 6px;border-left:6px solid var(--teal)}
+.must b{color:var(--teal)}
+.levels{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:14px;margin-top:12px}
+.lv{background:var(--brand2);padding:16px 18px;border-top:5px solid var(--teal)}
+.lv strong{display:block;font-size:19px;text-transform:uppercase}
+.lv p{margin:6px 0 0}
+.opts{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,260px),1fr));gap:14px;margin-top:14px}
+.opt{background:var(--card);border:1px solid var(--line);border-top:5px solid var(--teal);padding:18px;display:flex;flex-direction:column}
+.opt .l{font-size:64px;line-height:.9;font-weight:700;color:var(--accent)}
+.opt h4{font-size:20px;text-transform:uppercase;margin:6px 0 2px}
+.opt .k{font-size:14px;color:var(--soft);margin:0 0 10px}
+.opt dl{margin:0;display:grid;gap:8px}
+.opt dt{font-weight:600;font-size:14px;text-transform:uppercase;color:var(--accent)}
+.opt dd{margin:0}
+.new{display:inline-block;background:var(--btn);color:#fff;font-size:12px;font-weight:600;text-transform:uppercase;padding:2px 8px;margin-left:6px;vertical-align:middle}
+.vaat{display:flex;gap:6px;margin:10px 0 4px;flex-wrap:wrap}
+.vaat span{background:var(--deep);color:#fff;font-weight:700;font-size:clamp(28px,6vw,44px);width:1.6em;height:1.6em;display:grid;place-items:center;border-bottom:5px solid var(--teal)}
+.size .bar div{font-size:15px}
+.tl{display:grid;gap:10px;margin-top:12px}
+.tl div{display:grid;grid-template-columns:110px minmax(0,1fr);gap:12px;align-items:baseline;border-bottom:1px solid var(--line);padding-bottom:10px}
+.tl b{color:var(--accent);font-size:18px}
+.tips{margin:8px 0 0;padding-left:20px}.tips li{margin:6px 0}
+</style>
+  <section id="view-p16" class="p16" hidden>
+    <h2>Post-16 options</h2>
+    <p class="lead">Choosing what to do after Year 11 can feel complicated. It's simpler than it looks: first work out which <b>level</b> you'll study at, then pick the <b>route</b> that suits you.</p>
+    <div class="must"><b>Remember:</b> in England you must stay in education or training until you are 18. That can be full-time study at a sixth form or college, an apprenticeship, or work or volunteering alongside part-time training.</div>
+
+    <h3>Step 1: Level 2 or level 3?</h3>
+    <div class="levels">
+      <div class="lv"><strong>Level 3</strong><p>The next step up from GCSEs, and the level you need for university or a higher-level apprenticeship. Courses usually ask for five or more GCSEs at grade 4 or above, often including English and maths. Every course sets its own entry requirements, so always check.</p></div>
+      <div class="lv"><strong>Level 2</strong><p>The same level as GCSEs at grades 4 to 9. This is the right place to start if you need to build up your grades, skills or confidence first. It is a real step forward, not a step back.</p></div>
+    </div>
+
+    <h3>Step 2a: The two level 2 routes</h3>
+    <div class="opts">
+      <div class="opt"><h4>Foundation Certificate <span class="new">From Sept 2027</span></h4><p class="k">Level 2 · usually 1 year</p><dl><dt>Good for you if</dt><dd>you want to move up to level 3 (a V Level, A Level or T Level) but need a year to get there.</dd><dt>What it includes</dt><dd>a vocational subject, English and maths if you need them, work skills and support, and a taste of level 3 learning.</dd><dt>Leads to</dt><dd>a level 3 course the following year.</dd></dl></div>
+      <div class="opt"><h4>Occupational Certificate <span class="new">From Sept 2027</span></h4><p class="k">Level 2 · usually 2 years</p><dl><dt>Good for you if</dt><dd>you already know the kind of job you want and would like to learn the practical skills in a classroom or workshop first.</dd><dt>What it includes</dt><dd>job-focused skills designed with employers, plus English and maths if you need them.</dd><dt>Leads to</dt><dd>a job, an apprenticeship or further training in that sector.</dd></dl></div>
+    </div>
+
+    <h3>Step 2b: The level 3 routes: remember VAAT</h3>
+    <div class="vaat" aria-hidden="true"><span>V</span><span>A</span><span>A</span><span>T</span></div>
+    <div class="opts">
+      <div class="opt"><div class="l">V</div><h4>V Levels <span class="new">From Sept 2027</span></h4><p class="k">Vocational · 2 years · each one is the same size as an A Level</p><dl><dt>Good for you if</dt><dd>you like a subject area (for example digital, business or health) and want to learn it in a practical, applied way without picking one exact job yet.</dd><dt>Mix and match</dt><dd>take V Levels on their own, or alongside A Levels.</dd><dt>Leads to</dt><dd>university, an apprenticeship or work. V Levels carry the same UCAS points as A Levels.</dd></dl></div>
+      <div class="opt"><div class="l">A</div><h4>Apprenticeships</h4><p class="k">A real paid job with training · levels 2 up to degree level</p><dl><dt>Good for you if</dt><dd>you want to earn while you learn and get started in a career straight away.</dd><dt>What it involves</dt><dd>working for an employer and spending part of your time training, usually with a college or training provider. You get a wage and pay no course fees.</dd><dt>Leads to</dt><dd>a full qualification, real experience, and often a permanent job or a higher apprenticeship.</dd></dl></div>
+      <div class="opt"><div class="l">A</div><h4>A Levels</h4><p class="k">Academic · 2 years · usually 3 subjects</p><dl><dt>Good for you if</dt><dd>you enjoy studying subjects in depth and are comfortable with exams.</dd><dt>How it works</dt><dd>mostly assessed by exams at the end of Year 13. You can now mix A Levels with V Levels.</dd><dt>Leads to</dt><dd>university, a higher or degree apprenticeship, or work.</dd></dl></div>
+      <div class="opt"><div class="l">T</div><h4>T Levels</h4><p class="k">Technical · 2 years · about the size of 3 A Levels</p><dl><dt>Good for you if</dt><dd>you know the career area you want, for example engineering, health, digital or construction.</dd><dt>What it involves</dt><dd>mostly classroom and workshop learning, plus a substantial industry placement with an employer.</dd><dt>Leads to</dt><dd>skilled work, a higher apprenticeship or university.</dd></dl></div>
+    </div>
+
+    <h3>How big is each course?</h3>
+    <p style="margin:0;color:var(--soft)">Guided learning hours over the whole course. Foundation and Occupational Certificates show the middle of their range.</p>
+    <div class="bars size" id="size-bars"></div>
+
+    <h3>What's changing, and when</h3>
+    <div class="tl">
+      <div><b>Sept 2027</b><span>The first V Levels (accounting and finance, digital systems and data, education), with the first Foundation and Occupational Certificates. Today's Year 11 are the first students who can choose them.</span></div>
+      <div><b>Sept 2028</b><span>More V Levels, including business, engineering, health, science, social care, and sales and marketing. New T Levels in social care and in sport, physical activity and health.</span></div>
+      <div><b>2029–2030</b><span>Further subjects added, such as creative media, travel and tourism and animal care, until the new system is complete.</span></div>
+    </div>
+    <p style="color:var(--soft);font-size:15px">Many older vocational courses, such as some BTECs, will stop taking new students as the new courses arrive. Students already on a course can finish it.</p>
+
+    <h3>Good to know</h3>
+    <ul class="tips">
+      <li>If you don't get a grade 4 in English or maths, you'll carry on studying it after Year 11 alongside your main course.</li>
+      <li>There is no wrong door. Level 2 can lead to level 3, and every level 3 route can lead to university, an apprenticeship or a job.</li>
+      <li>Go to open days. Entry requirements and the courses on offer vary between sixth forms and colleges, so check the <a href="#opendays">open days</a> and <a href="#college">college courses</a> pages.</li>
+    </ul>
+    <p class="src">Sources: Department for Education, <a href="https://www.gov.uk/government/publications/post-16-pathways-implementation-plan/post-16-pathways-implementation-plan">Post-16 pathways implementation plan</a>; <a href="https://www.gov.uk/guidance/qualification-funding-approval/post-16-pathways-reform">post-16 pathways reform</a>. Subjects and dates may still change. Checked December 2026.</p>
+  </section>
+
   <section id="view-lmi" class="lmi" hidden>
     <h2>The local job market</h2>
     <p class="lead">Haybridge sits between Worcestershire and the Black Country, so most students will study or work in one or both. Labour market information (LMI) shows which jobs are out there, where they are growing and what they pay.</p>
@@ -248,10 +322,10 @@ function matches(o){
 const byDate=(a,b)=>(day(a.date)||9e15)-(day(b.date)||9e15);
 
 function renderNav(view){
-  $('nav').innerHTML=[['','Home'],...SECTIONS.map(s=>[s.id,s.name]),['lmi','Local job market']].map(([id,n])=>`<a href="#${id}"${id===view?' aria-current="page"':''}>${esc(n)}</a>`).join('');
+  $('nav').innerHTML=[['','Home'],['post16','Post-16 options'],...SECTIONS.map(s=>[s.id,s.name]),['lmi','Local job market']].map(([id,n])=>`<a href="#${id}"${id===view?' aria-current="page"':''}>${esc(n)}</a>`).join('');
 }
 function renderTiles(){
-  $('tiles').innerHTML=SECTIONS.map(s=>{const n=ALL.filter(o=>o.section===s.id&&!isPast(o)).length;return `<a class="tile" href="#${s.id}"><b>${n}</b><strong>${esc(s.name)}</strong><small>${n===1?'opportunity':'opportunities'} coming up</small></a>`}).join('')+`<a class="tile" href="#lmi"><b>LMI</b><strong>Local job market</strong><small>Worcestershire and Dudley</small></a>`;
+  $('tiles').innerHTML=SECTIONS.map(s=>{const n=ALL.filter(o=>o.section===s.id&&!isPast(o)).length;return `<a class="tile" href="#${s.id}"><b>${n}</b><strong>${esc(s.name)}</strong><small>${n===1?'opportunity':'opportunities'} coming up</small></a>`}).join('')+`<a class="tile" href="#post16"><b>VAAT</b><strong>Post-16 options</strong><small>Your choices after Year 11</small></a><a class="tile" href="#lmi"><b>LMI</b><strong>Local job market</strong><small>Worcestershire and Dudley</small></a>`;
 }
 function renderAud(){
   $('aud').innerHTML=AUD.map(a=>`<button class="chip" aria-pressed="${a===aud}" data-a="${esc(a)}">${esc(a)}</button>`).join('');
@@ -275,11 +349,11 @@ function bars(id,rows,fmt){
 }
 function route(){
   const view=location.hash.slice(1);
-  const lmi=view==='lmi';
+  const lmi=view==='lmi',p16=view==='post16';
   renderNav(view);
   $('home-hero').hidden=view!=='';
-  $('view-list').hidden=lmi;$('view-lmi').hidden=!lmi;
-  if(!lmi)renderList(view);
+  $('view-list').hidden=lmi||p16;$('view-lmi').hidden=!lmi;$('view-p16').hidden=!p16;
+  if(!lmi&&!p16)renderList(view);
   if(view)scrollTo(0,0);
 }
 $('aud').addEventListener('click',e=>{const b=e.target.closest('[data-a]');if(!b)return;aud=aud===b.dataset.a?null:b.dataset.a;try{aud?localStorage.setItem('hc-aud',aud):localStorage.removeItem('hc-aud')}catch(e){}renderAud();route()});
@@ -288,6 +362,7 @@ addEventListener('hashchange',route);
 addEventListener('claude:export',e=>e.detail.setRows('#list',ALL.map(o=>({Section:sname(o.section),Title:o.title,Provider:o.provider,Date:o.date,Time:o.time,Audience:(o.audience||[]).join(', '),Details:o.summary,Link:o.link}))));
 bars('worcs-bars',[['Business and professional services',14.3],['Health and care',14.1],['Advanced manufacturing and engineering',10.5],['Construction',5.8],['Agri-tech',5.6]],v=>v+'%');
 bars('dudley-bars',[['Admin, business, ICT, finance and professional',117000],['Retail and wholesale',95000],['Health and social care',90000],['Manufacturing',69000]],v=>Math.round(v/1000)+'k');
+bars('size-bars',[['T Level',1080],['Occupational Certificate',630],['A Level (each)',360],['V Level (each)',360],['Foundation Certificate',270]],v=>v+' hrs');
 renderTiles();renderAud();route();
 }
 </script>
