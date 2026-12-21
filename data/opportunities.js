@@ -21,6 +21,20 @@
 
 window.OPPORTUNITIES = [
   {
+    section: "apprenticeships",
+    title: "QinetiQ degree apprenticeships, starting September 2027",
+    provider: "QinetiQ",
+    type: "Degree apprenticeship",
+    audience: ["Year 13"],
+    date: "2027-01-29",
+    dateIs: "closes",
+    time: "Apply by 29 January 2027",
+    location: "Malvern (three degree-level roles) and other QinetiQ sites across the UK",
+    summary: "Degree-level apprenticeships in technology, including software engineering and cyber security, with some level 3 roles at other sites too. A great alternative to university for students interested in tech. On the QinetiQ careers site, choose Job Categories > Early Careers, then filter by Apprentices under Job Classification.",
+    link: "https://careers.qinetiq.com/",
+    added: "2026-12-21"
+  },
+  {
     section: "university",
     title: "UniFest 2027: free university summer schools",
     provider: "Aimhigher West Midlands",
