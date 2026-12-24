@@ -22,6 +22,19 @@
 window.OPPORTUNITIES = [
   {
     section: "apprenticeships",
+    title: "Mazak Apprenticeship Open Evening",
+    provider: "Yamazaki Mazak UK",
+    type: "Open evening",
+    audience: ["Year 11", "Year 12", "Year 13", "Parents"],
+    date: "2027-01-28",
+    time: "17:00–20:00 (starts promptly at 17:00)",
+    location: "Yamazaki Mazak, Badgeworth Drive, Worcester WR4 9NF",
+    summary: "Find out about engineering and manufacturing apprenticeships at Mazak's machine tool factory in Worcester. The evening includes a presentation and a factory tour, and you can bring a parent, guardian or friend. Register your attendance using the online form, or email applyforapprenticeship@mazak.co.uk.",
+    link: "https://forms.cloud.microsoft/Pages/ResponsePage.aspx?id=ZJClJ_PIeky7sgDBXSk-EnU9a5b8VNVFrDybHcnMSTxUQlo1WVZXNzdNMDZJSU4zSFFRWFdJNENDMS4u",
+    added: "2026-12-24"
+  },
+  {
+    section: "apprenticeships",
     title: "QinetiQ degree apprenticeships, starting September 2027",
     provider: "QinetiQ",
     type: "Degree apprenticeship",
